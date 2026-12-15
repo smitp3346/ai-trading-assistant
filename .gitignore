@@ -1,0 +1,13 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# React / Node
+node_modules/
+dist/
+
+# Secrets
+.env
+backend/firebase-credentials.json

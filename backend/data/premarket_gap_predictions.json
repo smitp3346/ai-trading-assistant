@@ -1,0 +1,26 @@
+{
+  "2026-09-29": {
+    "direction": "FLAT",
+    "expected_points": 0.0,
+    "locked": true,
+    "status": "LOCKED",
+    "calculated_at": "2026-09-29T09:14:33.148608+05:30",
+    "locked_at": "2026-09-29T09:15:03.346983+05:30"
+  },
+  "2026-09-30": {
+    "direction": "FLAT",
+    "expected_points": 1.38,
+    "locked": true,
+    "status": "LOCKED",
+    "calculated_at": "2026-09-30T09:14:38.337317+05:30",
+    "locked_at": "2026-09-30T09:15:08.798409+05:30"
+  },
+  "2026-11-26": {
+    "direction": "FLAT",
+    "expected_points": 0.0,
+    "locked": true,
+    "status": "LOCKED",
+    "calculated_at": "2026-11-26T09:14:45.950896+05:30",
+    "locked_at": "2026-11-26T09:15:37.985796+05:30"
+  }
+}

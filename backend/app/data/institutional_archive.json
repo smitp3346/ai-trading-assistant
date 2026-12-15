@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-11-25T17:16:00.285410+00:00",
+  "fii_net": null,
+  "dii_net": null,
+  "pcr_archive": [],
+  "notes": [
+    "Placeholder institutional archive. Wire your preferred NSE/FII/DII source here.",
+    "The file is kept so the dashboard has a stable historical analytics contract."
+  ]
+}
